@@ -1,0 +1,20 @@
+{
+  "name": "ai-news-push",
+  "version": "1.0.0",
+  "description": "AI最新资讯推送项目",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest"
+  },
+  "keywords": ["AI", "news", "push", "资讯", "推送"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
